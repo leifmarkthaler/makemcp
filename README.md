@@ -1,7 +1,6 @@
 # MakeMCP
 
-> [!WARNING]
-> **This project is obsolete and no longer maintained.** The repository is archived and no further releases will follow.
+> **⚠️ This project is obsolete and no longer maintained.** The repository is archived; 0.1.1 is the final release.
 > The official [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) now provides the same decorator-based way to build servers (`FastMCP`), so please use it directly: `pip install mcp`.
 
 The fastest way to create MCP (Model Context Protocol) servers in Python. Zero boilerplate, maximum functionality.
